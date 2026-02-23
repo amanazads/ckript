@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ScriptBridge — Coming Soon</title>
-  <meta name="description" content="ScriptBridge is launching soon. The future of script discovery — connecting brilliant creators with producers, directors, and investors." />
+  <title>ckript.com — Coming Soon</title>
+  <meta name="description" content="ckript is launching soon. The future of script discovery — connecting brilliant creators with producers, directors, and investors through AI-powered tools." />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after {
@@ -234,7 +234,39 @@
     }
 
     /* Content wrapper above bg */
-    .content { position: relative; z-index: 1; padding: 48px 24px 80px; text-align: center; max-width: 640px; width: 100%; }
+    .content { position: relative; z-index: 1; padding: 48px 24px 80px; text-align: center; max-width: 720px; width: 100%; }
+
+    /* What is ckript cards */
+    .what-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 40px;
+    }
+    .what-card {
+      background: rgba(15,23,42,0.7);
+      border: 1px solid rgba(51,65,85,0.5);
+      border-radius: 14px;
+      padding: 22px 18px;
+      text-align: center;
+      transition: border-color 0.3s, transform 0.3s;
+      backdrop-filter: blur(8px);
+    }
+    .what-card:hover {
+      border-color: rgba(6,182,212,0.4);
+      transform: translateY(-3px);
+    }
+    .what-card .icon { font-size: 1.8rem; margin-bottom: 10px; }
+    .what-card h3 { font-size: 0.875rem; font-weight: 700; color: #f1f5f9; margin-bottom: 6px; }
+    .what-card p  { font-size: 0.775rem; color: #475569; line-height: 1.6; }
+
+    /* Divider */
+    .divider {
+      width: 48px; height: 2px;
+      background: linear-gradient(90deg, #06b6d4, #3b82f6);
+      border-radius: 999px;
+      margin: 32px auto;
+    }
 
     @media (max-width: 480px) {
       .countdown-box { padding: 14px 16px; min-width: 64px; }
@@ -255,18 +287,22 @@
   <div class="content">
 
     <!-- Logo -->
-    <div class="fade1 logo-wrap" style="margin-bottom:28px;">
+    <div class="fade1 logo-wrap" style="margin-bottom:24px;">
       <div class="logo-icon">
         <svg width="36" height="36" viewBox="0 0 32 32" fill="none">
           <path d="M8 11h4v10H8zM14 8h4v14h-4zM20 13h4v6h-4z" fill="white" opacity="0.95"/>
         </svg>
       </div>
-      <p style="font-size:1.5rem;font-weight:900;" class="grad">ScriptBridge</p>
+    </div>
+
+    <!-- Main site title -->
+    <div class="fade1" style="margin-bottom:8px;">
+      <h1 style="font-size:clamp(3rem,10vw,5.5rem);font-weight:900;letter-spacing:-0.04em;"><span class="grad">ckript</span><span style="color:#334155;">.com</span></h1>
     </div>
 
     <!-- Badge -->
-    <div class="fade2" style="margin-bottom:20px;">
-      <span class="badge">🎬 Something big is coming</span>
+    <div class="fade2" style="margin-bottom:18px;">
+      <span class="badge">🎬 Coming Soon</span>
     </div>
 
     <!-- Shimmer bar -->
@@ -275,14 +311,44 @@
     </div>
 
     <!-- Headline -->
-    <div class="fade3" style="margin-bottom:16px;">
-      <h1>We're Building the<br/><span class="grad">Future of Script Discovery</span></h1>
+    <div class="fade3" style="margin-bottom:14px;">
+      <h1 style="font-size:clamp(1.5rem,4vw,2.4rem);">Where Scripts Meet <span class="grad">the Industry</span></h1>
     </div>
 
     <!-- Subtext -->
-    <p class="fade3" style="color:#64748b;font-size:1rem;line-height:1.8;max-width:500px;margin:0 auto 36px;">
-      ScriptBridge will connect brilliant creators with producers, directors, and investors — through AI-powered trailers, smart matching, and instant monetization. Be the first to know when we launch.
+    <p class="fade3" style="color:#64748b;font-size:1rem;line-height:1.8;max-width:520px;margin:0 auto 12px;">
+      ckript is the marketplace where screenwriters, directors, and creative talent connect with producers and investors — powered by AI discovery, instant monetization, and zero gatekeepers.
     </p>
+
+    <!-- Divider -->
+    <div class="fade3"><div class="divider"></div></div>
+
+    <!-- What is ckript -->
+    <div class="fade3" style="margin-bottom:8px;">
+      <p style="font-size:0.7rem;font-weight:700;color:#334155;text-transform:uppercase;letter-spacing:0.12em;">What ckript does</p>
+    </div>
+    <div class="fade3 what-grid" style="margin-bottom:40px;">
+      <div class="what-card">
+        <div class="icon">🎬</div>
+        <h3>AI Script Trailers</h3>
+        <p>Upload your script and get a 30-second AI-generated trailer in minutes — no budget needed.</p>
+      </div>
+      <div class="what-card">
+        <div class="icon">🎯</div>
+        <h3>Smart Matching</h3>
+        <p>Our algorithm connects your script with producers actively searching for your genre and style.</p>
+      </div>
+      <div class="what-card">
+        <div class="icon">💸</div>
+        <h3>Earn Instantly</h3>
+        <p>Producers pay to unlock your full script. You keep 50% — paid directly, no middlemen.</p>
+      </div>
+      <div class="what-card">
+        <div class="icon">🤝</div>
+        <h3>For Everyone</h3>
+        <p>Writers, directors, producers, investors — one platform built for every creative professional.</p>
+      </div>
+    </div>
 
     <!-- Countdown -->
     <div class="fade4" style="margin-bottom:40px;">
@@ -309,16 +375,17 @@
     </div>
 
     <!-- Feature tags -->
-    <div class="fade6 tags" style="margin-top:32px;">
+    <div class="fade6 tags" style="margin-top:28px;">
       <span class="tag">⚡ AI Trailers</span>
       <span class="tag">🎯 Smart Matching</span>
       <span class="tag">💸 50% Revenue Share</span>
       <span class="tag">🎭 Pre-Attached Talent</span>
+      <span class="tag">🔒 Zero Gatekeepers</span>
     </div>
 
   </div>
 
-  <div class="footer">&copy; 2026 ScriptBridge — Connecting brilliant ideas with brilliant people.</div>
+  <div class="footer">&copy; 2026 ckript.com — Connecting brilliant ideas with brilliant people.</div>
 
   <script>
     // Countdown to launch — set your target date here
